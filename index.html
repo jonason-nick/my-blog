@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我的知识博客</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./">我的知识博客</a>
+      <span class="tagline">用 git push 更新世界</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- 文章列表页 -->
+    <section id="list-view">
+      <h1 class="page-title">全部文章</h1>
+      <div id="post-list" class="post-list"></div>
+    </section>
+
+    <!-- 单篇文章页 -->
+    <article id="post-view" class="post-view" hidden>
+      <button class="back" id="back-btn">← 返回列表</button>
+      <h1 id="post-title"></h1>
+      <time id="post-date" class="muted"></time>
+      <div id="post-body" class="prose"></div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">由 GitHub Pages 托管 · 免费</div>
+  </footer>
+</body>
+</html>
