@@ -4,5 +4,11 @@
     "title": "Hello, World — My Blog Is Live",
     "date": "2026-12-17",
     "excerpt": "My first post, about how this blog was built."
+  },
+  {
+    "file": "how-to-live-better.md",
+    "title": "我收藏的一份实用清单：《高性价比人生指南》",
+    "date": "2026-12-17",
+    "excerpt": "一本 677 条建议的开源生活知识书，以及为什么值得收藏而不是照搬。"
   }
 ]
